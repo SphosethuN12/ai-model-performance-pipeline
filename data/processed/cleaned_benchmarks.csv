@@ -1,0 +1,181 @@
+model_version,score,release_date,organization,country,benchmark
+seed-1.8_high,0.8106060606060606,2025-12-18,ByteDance,China,gpqa_diamond
+seed-1.6,0.7758838383838383,2025-06-11,ByteDance,China,gpqa_diamond
+Qwen3-32B_none,0.5410353535353535,2025-04-29,Alibaba,China,gpqa_diamond
+qwen3-30b-a3b-thinking-2507,0.7007575757575758,2025-07-30,Alibaba,China,gpqa_diamond
+qwen3-30b-a3b-instruct-2507,0.5561868686868687,2025-07-29,Alibaba,China,gpqa_diamond
+Qwen3-30B-A3B_none,0.5037878787878788,2025-04-29,Alibaba,China,gpqa_diamond
+Qwen3-30B-A3B,0.6167929292929293,2025-04-29,Alibaba,China,gpqa_diamond
+mistral-small-3.1-2503,0.41919191919191917,2025-03-17,Mistral AI,France,gpqa_diamond
+mistral-small-3-2501,0.47285353535353536,2025-01-30,Mistral AI,France,gpqa_diamond
+magistral-small-2509,0.476010101010101,2025-09-18,Mistral AI,France,gpqa_diamond
+qwen3-4b_none,0.4356060606060606,2025-04-29,Alibaba,China,gpqa_diamond
+qwen3-4b,0.5233585858585859,2025-04-29,Alibaba,China,gpqa_diamond
+Qwen3-32B,0.6571969696969697,2025-04-29,Alibaba,China,gpqa_diamond
+qwen3-14b_none,0.5340909090909091,2025-04-29,Alibaba,China,gpqa_diamond
+qwen3-14b,0.6376262626262627,2025-04-29,Alibaba,China,gpqa_diamond
+qwen3-1.7b_none,0.3061868686868687,2025-04-29,Alibaba,China,gpqa_diamond
+qwen3-1.7b,0.380050505050505,2025-04-29,Alibaba,China,gpqa_diamond
+mistral-small-3.2-2506,0.49053030303030304,2025-06-20,Mistral AI,France,gpqa_diamond
+gemma-3-4b-it,0.23232323232323232,2025-03-12,Google DeepMind,United States of America,gpqa_diamond
+gemma-3-1b-it,0.1994949494949495,2025-03-12,Google DeepMind,United States of America,gpqa_diamond
+gemma-3-12b-it,0.39457070707070707,2025-03-12,Google DeepMind,United States of America,gpqa_diamond
+DeepSeek-R1-Distill-Qwen-32B,0.6414141414141414,2025-01-20,DeepSeek,China,gpqa_diamond
+DeepSeek-R1-Distill-Qwen-1.5B,0.33585858585858586,2025-01-20,DeepSeek,China,gpqa_diamond
+QwQ-32B,0.6534090909090909,2025-03-05,Alibaba,China,gpqa_diamond
+qwen3-8b_none,0.47474747474747475,2025-04-28,Alibaba,China,gpqa_diamond
+qwen3-8b,0.5675505050505051,2025-04-28,Alibaba,China,gpqa_diamond
+gemma-3-27b-it,0.4772727272727273,2025-03-12,Google DeepMind,United States of America,gpqa_diamond
+gpt-oss-20b_medium,0.6079545454545454,2025-08-05,OpenAI,United States of America,gpqa_diamond
+gpt-oss-20b_low,0.5315656565656566,2025-08-05,OpenAI,United States of America,gpqa_diamond
+o3-2025-04-16_medium,0.8080808080808081,2025-04-16,OpenAI,United States of America,gpqa_diamond
+gpt-5.1-2025-11-13_none,0.6666666666666666,2025-11-13,OpenAI,United States of America,gpqa_diamond
+o4-mini-2025-04-16_medium,0.7777777777777778,2025-04-16,OpenAI,United States of America,gpqa_diamond
+gpt-5-mini-2025-08-07_minimal,0.7171717171717171,2025-08-07,OpenAI,United States of America,gpqa_diamond
+gpt-oss-20b_high,0.4595959595959596,2025-08-05,OpenAI,United States of America,gpqa_diamond
+gemini-3-flash-preview_high,0.8939393939393939,2025-12-17,Google DeepMind,United States of America,gpqa_diamond
+magistral-small-2506,0.5606060606060606,2025-06-10,Mistral AI,France,gpqa_diamond
+gpt-5-2025-08-07_minimal,0.7171717171717171,2025-08-07,OpenAI,United States of America,gpqa_diamond
+o3-mini-2025-01-31_low,0.6818181818181818,2025-01-31,OpenAI,United States of America,gpqa_diamond
+deepseek-chat,0.7121212121212122,2025-12-01,DeepSeek,China,gpqa_diamond
+o3-2025-04-16_low,0.797979797979798,2025-04-16,OpenAI,United States of America,gpqa_diamond
+gpt-5-nano-2025-08-07_low,0.5757575757575758,2025-08-07,OpenAI,United States of America,gpqa_diamond
+gpt-5-nano-2025-08-07_minimal,0.48484848484848486,2025-08-07,OpenAI,United States of America,gpqa_diamond
+gpt-5.2-2025-12-11_none,0.7323232323232324,2025-12-11,OpenAI,United States of America,gpqa_diamond
+o4-mini-2025-04-16_low,0.7525252525252525,2025-04-16,OpenAI,United States of America,gpqa_diamond
+glm-4.7,0.8333333333333334,2025-12-22,Z.ai (Zhipu AI),China,gpqa_diamond
+gemini-3-flash-preview,0.8320707070707071,2025-12-17,Google DeepMind,United States of America,gpqa_diamond
+deepseek-reasoner,0.8342352092352093,2025-12-01,DeepSeek,China,gpqa_diamond
+gpt-5.2-2025-12-11_xhigh,0.914,2025-12-11,OpenAI,United States of America,gpqa_diamond
+Qwen3-235B-A22B-Thinking-2507,0.8005050505050505,2025-07-25,Alibaba,China,gpqa_diamond
+openai/gpt-oss-120b_high,0.7575757575757576,2025-08-05,OpenAI,United States of America,gpqa_diamond
+gpt-5.2-2025-12-11_high,0.8819444444444444,2025-12-11,OpenAI,United States of America,gpqa_diamond
+gpt-5.2-2025-12-11_medium,0.8787878787878788,2025-12-11,OpenAI,United States of America,gpqa_diamond
+gpt-5.2-2025-12-11_low,0.827020202020202,2025-12-11,OpenAI,United States of America,gpqa_diamond
+claude-opus-4-5-20251101_16K,0.8547979797979798,2025-11-24,Anthropic,United States of America,gpqa_diamond
+claude-opus-4-5-20251101_32K,0.860479797979798,2025-11-24,Anthropic,United States of America,gpqa_diamond
+claude-opus-4-5-20251101,0.8068181818181818,2025-11-24,Anthropic,United States of America,gpqa_diamond
+gemini-3-pro-preview,0.9261363636363636,2025-11-18,Google DeepMind,United States of America,gpqa_diamond
+gpt-5.1-2025-11-13_medium,0.8503787878787878,2025-11-13,OpenAI,United States of America,gpqa_diamond
+gemini-2.5-pro,0.8529040404040404,2025-06-17,Google DeepMind,United States of America,gpqa_diamond
+gpt-5.1-2025-11-13_high,0.8762626262626263,2025-11-13,OpenAI,United States of America,gpqa_diamond
+kimi-k2-thinking-turbo,0.8421717171717171,2025-11-06,Moonshot,China,gpqa_diamond
+gpt-5-nano-2025-08-07_high,0.6944444444444444,2025-08-07,OpenAI,United States of America,gpqa_diamond
+gpt-5-mini-2025-08-07_high,0.75,2025-08-07,OpenAI,United States of America,gpqa_diamond
+gpt-5-2025-08-07_high,0.8617424242424242,2025-08-07,OpenAI,United States of America,gpqa_diamond
+claude-sonnet-4-5-20250929_16K,0.7878787878787878,2025-09-29,Anthropic,United States of America,gpqa_diamond
+claude-sonnet-4-5-20250929_59K,0.8232323232323232,2025-09-29,Anthropic,United States of America,gpqa_diamond
+claude-haiku-4-5-20251001_32K,0.7121212121212122,2025-10-15,Anthropic,United States of America,gpqa_diamond
+claude-sonnet-4-5-20250929_32K,0.817258883248731,2025-09-29,Anthropic,United States of America,gpqa_diamond
+claude-haiku-4-5-20251001,0.6047979797979798,2025-10-15,Anthropic,United States of America,gpqa_diamond
+qwen3-max-2025-09-23,0.726010101010101,2025-09-24,Alibaba,China,gpqa_diamond
+claude-sonnet-4-5-20250929,0.7373737373737373,2025-09-29,Anthropic,United States of America,gpqa_diamond
+gpt-5-mini-2025-08-07_medium,0.7165404040404041,2025-08-07,OpenAI,United States of America,gpqa_diamond
+gpt-5-2025-08-07_medium,0.8535353535353535,2025-08-07,OpenAI,United States of America,gpqa_diamond
+gpt-5-nano-2025-08-07_medium,0.6742424242424242,2025-08-07,OpenAI,United States of America,gpqa_diamond
+claude-opus-4-1-20250805_27K,0.7676767676767676,2025-08-05,Anthropic,United States of America,gpqa_diamond
+claude-opus-4-1-20250805_16K,0.7727272727272727,2025-08-05,Anthropic,United States of America,gpqa_diamond
+claude-opus-4-1-20250805,0.7323232323232324,2025-08-05,Anthropic,United States of America,gpqa_diamond
+gemini-2.5-pro-preview-06-05,0.8484848484848485,2025-06-05,Google DeepMind,United States of America,gpqa_diamond
+qwen3-235b-a22b,0.7070707070707071,2025-04-29,Alibaba,China,gpqa_diamond
+gemini-2.5-pro-preview-05-06,0.6666666666666666,2025-05-06,Google DeepMind,United States of America,gpqa_diamond
+DeepSeek-R1-0528,0.7632575757575758,2025-05-28,DeepSeek,China,gpqa_diamond
+claude-3-7-sonnet-20250219_64K,0.7850378787878788,2025-02-24,Anthropic,United States of America,gpqa_diamond
+grok-3-mini-beta_high,0.7462121212121212,2025-04-09,xAI,United States of America,gpqa_diamond
+DeepSeek-R1,0.6922348484848484,2025-01-20,DeepSeek,China,gpqa_diamond
+claude-sonnet-4-20250514_59K,0.7781991873045173,2025-05-22,Anthropic,United States of America,gpqa_diamond
+grok-3-beta,0.6758207070707071,2025-04-09,xAI,United States of America,gpqa_diamond
+claude-sonnet-4-20250514_32K,0.7828282828282829,2025-05-22,Anthropic,United States of America,gpqa_diamond
+claude-opus-4-20250514_16K,0.7626262626262627,2025-05-22,Anthropic,United States of America,gpqa_diamond
+claude-sonnet-4-20250514_16K,0.7575757575757576,2025-05-22,Anthropic,United States of America,gpqa_diamond
+claude-sonnet-4-20250514,0.6666666666666666,2025-05-22,Anthropic,United States of America,gpqa_diamond
+claude-opus-4-20250514,0.6919191919191919,2025-05-22,Anthropic,United States of America,gpqa_diamond
+mistral-medium-2505,0.5953282828282829,2025-05-07,Mistral AI,France,gpqa_diamond
+o4-mini-2025-04-16_high,0.7960858585858586,2025-04-16,OpenAI,United States of America,gpqa_diamond
+o3-2025-04-16_high,0.8181818181818182,2025-04-16,OpenAI,United States of America,gpqa_diamond
+gpt-4.1-mini-2025-04-14,0.6584595959595959,2025-04-14,OpenAI,United States of America,gpqa_diamond
+gpt-4.1-nano-2025-04-14,0.48926767676767674,2025-04-14,OpenAI,United States of America,gpqa_diamond
+gpt-4.1-2025-04-14,0.6691919191919192,2025-04-14,OpenAI,United States of America,gpqa_diamond
+qwq-plus,0.6540404040404041,2025-04-08,Alibaba,China,gpqa_diamond
+grok-3-mini-beta_low,0.7626262626262627,2025-04-09,xAI,United States of America,gpqa_diamond
+Llama-4-Scout-17B-16E-Instruct,0.5183080808080808,2025-04-05,Meta AI,United States of America,gpqa_diamond
+Llama-4-Maverick-17B-128E-Instruct-FP8,0.6698232323232324,2025-04-05,Meta AI,United States of America,gpqa_diamond
+qwen-plus-2025-01-25,0.4810606060606061,2025-01-25,Alibaba,China,gpqa_diamond
+qwen-max-2025-01-25,0.5612373737373737,2025-01-25,Alibaba,China,gpqa_diamond
+DeepSeek-V3-0324,0.6761363636363636,2025-03-24,DeepSeek,China,gpqa_diamond
+gemini-2.5-pro-exp-03-25,0.8383838383838383,2025-03-25,Google DeepMind,United States of America,gpqa_diamond
+mistral-small-2503,0.47474747474747475,2025-03-17,Mistral AI,France,gpqa_diamond
+DeepSeek-R1-Distill-Qwen-14B,0.44696969696969696,2025-01-20,DeepSeek,China,gpqa_diamond
+claude-3-7-sonnet-20250219_32K,0.7676767676767676,2025-02-24,Anthropic,United States of America,gpqa_diamond
+DeepSeek-R1-Distill-Llama-70B,0.5574494949494949,2025-01-20,DeepSeek,China,gpqa_diamond
+gpt-4.5-preview-2025-02-27,0.6868686868686869,2025-02-27,OpenAI,United States of America,gpqa_diamond
+claude-3-7-sonnet-20250219_16K,0.7676767676767676,2025-02-24,Anthropic,United States of America,gpqa_diamond
+claude-3-7-sonnet-20250219,0.6603535353535354,2025-02-24,Anthropic,United States of America,gpqa_diamond
+o3-mini-2025-01-31_high,0.7702020202020202,2025-01-31,OpenAI,United States of America,gpqa_diamond
+gemini-2.0-pro-exp-02-05,0.6565656565656566,2025-02-05,Google DeepMind,United States of America,gpqa_diamond
+gemini-2.0-flash-thinking-exp-01-21,0.5707070707070707,2025-01-21,"Google DeepMind,Google",United States of America,gpqa_diamond
+gemini-2.0-flash-001,0.6414141414141414,2025-02-05,"Google DeepMind,Google",United States of America,gpqa_diamond
+o3-mini-2025-01-31_medium,0.742739898989899,2025-01-31,OpenAI,United States of America,gpqa_diamond
+mistral-small-2501,0.4529671717171717,2025-01-25,Mistral AI,France,gpqa_diamond
+grok-4-0709,0.87,2025-07-09,xAI,United States of America,gpqa_diamond
+gpt-5-mini-2025-08-07_high,0.9784743202416919,2025-08-07,OpenAI,United States of America,math_level_5
+gpt-5-2025-08-07_high,0.9813066465256798,2025-08-07,OpenAI,United States of America,math_level_5
+claude-haiku-4-5-20251001_32K,0.9636087945413192,2025-10-15,Anthropic,United States of America,math_level_5
+claude-sonnet-4-5-20250929_32K,0.9773413897280967,2025-09-29,Anthropic,United States of America,math_level_5
+claude-haiku-4-5-20251001,0.8691465256797583,2025-10-15,Anthropic,United States of America,math_level_5
+qwen3-max-2025-09-23,0.9712990936555891,2025-09-24,Alibaba,China,math_level_5
+gpt-5-2025-08-07_medium,0.9792296072507553,2025-08-07,OpenAI,United States of America,math_level_5
+gpt-5-nano-2025-08-07_medium,0.952416918429003,2025-08-07,OpenAI,United States of America,math_level_5
+gpt-5-nano-2025-08-07_high,0.9490181268882175,2025-08-07,OpenAI,United States of America,math_level_5
+gpt-5-mini-2025-08-07_medium,0.9679003021148036,2025-08-07,OpenAI,United States of America,math_level_5
+qwen3-235b-a22b,0.6885699899295065,2025-04-29,Alibaba,China,math_level_5
+DeepSeek-R1-0528,0.9663897280966768,2025-05-28,DeepSeek,China,math_level_5
+claude-sonnet-4-20250514,0.8436555891238671,2025-05-22,Anthropic,United States of America,math_level_5
+claude-opus-4-20250514,0.850453172205438,2025-05-22,Anthropic,United States of America,math_level_5
+gemini-2.5-pro-preview-05-06,0.9590256797583081,2025-05-06,Google DeepMind,United States of America,math_level_5
+gemini-2.5-pro-preview-03-25,0.9556268882175226,2025-03-31,Google DeepMind,United States of America,math_level_5
+mistral-medium-2505,0.8162764350453172,2025-05-07,Mistral AI,France,math_level_5
+o4-mini-2025-04-16_high,0.978285498489426,2025-04-16,OpenAI,United States of America,math_level_5
+o3-2025-04-16_high,0.9777190332326284,2025-04-16,OpenAI,United States of America,math_level_5
+gpt-4.1-mini-2025-04-14,0.8729229607250756,2025-04-14,OpenAI,United States of America,math_level_5
+gpt-4.1-nano-2025-04-14,0.6999622356495468,2025-04-14,OpenAI,United States of America,math_level_5
+gpt-4.1-2025-04-14,0.8300604229607251,2025-04-14,OpenAI,United States of America,math_level_5
+grok-3-mini-beta_low,0.9093655589123867,2025-04-09,xAI,United States of America,math_level_5
+grok-3-mini-beta_high,0.8806646525679759,2025-04-09,xAI,United States of America,math_level_5
+grok-3-beta,0.8874622356495468,2025-04-09,xAI,United States of America,math_level_5
+Llama-4-Maverick-17B-128E-Instruct-FP8,0.7301737160120846,2025-04-05,Meta AI,United States of America,math_level_5
+Llama-4-Scout-17B-16E-Instruct,0.6227341389728097,2025-04-05,Meta AI,United States of America,math_level_5
+qwen-plus-2025-01-25,0.6527567975830816,2025-01-25,Alibaba,China,math_level_5
+qwen-max-2025-01-25,0.6718277945619335,2025-01-25,Alibaba,China,math_level_5
+DeepSeek-V3-0324,0.75547583081571,2025-03-24,DeepSeek,China,math_level_5
+mistral-small-2503,0.4677114803625378,2025-03-17,Mistral AI,France,math_level_5
+claude-3-7-sonnet-20250219_64K,0.9116314199395771,2025-02-24,Anthropic,United States of America,math_level_5
+gemma-3-27b-it,0.740370090634441,2025-03-12,Google DeepMind,United States of America,math_level_5
+claude-3-7-sonnet-20250219_32K,0.9003021148036254,2025-02-24,Anthropic,United States of America,math_level_5
+DeepSeek-R1-Distill-Qwen-14B,0.8712235649546828,2025-01-20,DeepSeek,China,math_level_5
+DeepSeek-R1-Distill-Llama-70B,0.8989803625377644,2025-01-20,DeepSeek,China,math_level_5
+gpt-4.5-preview-2025-02-27,0.7862537764350453,2025-02-27,OpenAI,United States of America,math_level_5
+claude-3-7-sonnet-20250219_16K,0.8625377643504532,2025-02-24,Anthropic,United States of America,math_level_5
+claude-3-7-sonnet-20250219,0.6818353474320241,2025-02-24,Anthropic,United States of America,math_level_5
+o3-mini-2025-01-31_high,0.9648791540785498,2025-01-31,OpenAI,United States of America,math_level_5
+gemini-2.0-pro-exp-02-05,0.8345921450151057,2025-02-05,Google DeepMind,United States of America,math_level_5
+gemini-2.0-flash-001,0.8216578549848943,2025-02-05,"Google DeepMind,Google",United States of America,math_level_5
+DeepSeek-R1,0.9305135951661632,2025-01-20,DeepSeek,China,math_level_5
+o3-mini-2025-01-31_medium,0.9516616314199395,2025-01-31,OpenAI,United States of America,math_level_5
+mistral-small-2501,0.4481684290030212,2025-01-25,Mistral AI,France,math_level_5
+gemini-3-flash-preview,0.7541322314049587,2025-12-17,Google DeepMind,United States of America,swe_bench_verified
+gpt-5.1-2025-11-13_high,0.6797520661157025,2025-11-13,OpenAI,United States of America,swe_bench_verified
+gpt-5.1-2025-11-13_high,0.6590909090909091,2025-11-13,OpenAI,United States of America,swe_bench_verified
+gemini-2.5-pro,0.5755693581780539,2025-06-17,Google DeepMind,United States of America,swe_bench_verified
+gemini-3-pro-preview,0.7293388429752066,2025-11-18,Google DeepMind,United States of America,swe_bench_verified
+gpt-5.2-2025-12-11_high,0.737603305785124,2025-12-11,OpenAI,United States of America,swe_bench_verified
+o3-2025-04-16_medium,0.6231884057971014,2025-04-16,OpenAI,United States of America,swe_bench_verified
+claude-opus-4-1-20250805,0.7334710743801653,2025-08-05,Anthropic,United States of America,swe_bench_verified
+gpt-4.1-2025-04-14,0.48541666666666666,2025-04-14,OpenAI,United States of America,swe_bench_verified
+gpt-5-2025-08-07_high,0.7355371900826446,2025-08-07,OpenAI,United States of America,swe_bench_verified
+claude-opus-4-20250514,0.7066115702479339,2025-05-22,Anthropic,United States of America,swe_bench_verified
+claude-opus-4-5-20251101,0.7665289256198347,2025-11-24,Anthropic,United States of America,swe_bench_verified
+claude-sonnet-4-5-20250929,0.7128099173553719,2025-09-29,Anthropic,United States of America,swe_bench_verified
+gpt-5-2025-08-07_medium,0.7148760330578512,2025-08-07,OpenAI,United States of America,swe_bench_verified
+claude-3-7-sonnet-20250219,0.609504132231405,2025-02-24,Anthropic,United States of America,swe_bench_verified
+gpt-5-mini-2025-08-07_medium,0.6466942148760331,2025-08-07,OpenAI,United States of America,swe_bench_verified
